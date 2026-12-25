@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Telegram Shop Bot">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15181E"/>
+      <stop offset=".58" stop-color="#0D0F12"/>
+      <stop offset="1" stop-color="#090A0C"/>
+    </linearGradient>
+    <radialGradient id="ember" cx="92%" cy="18%" r="65%">
+      <stop offset="0" stop-color="#FF7A2F" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#FF7A2F" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#FF7A2F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emberLeft" cx="12%" cy="95%" r="55%">
+      <stop offset="0" stop-color="#FFB07F" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#FFB07F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A2F"/>
+      <stop offset="1" stop-color="#FFB07F"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".038" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="22" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="22" fill="url(#ember)"/>
+  <rect width="1280" height="360" rx="22" fill="url(#emberLeft)"/>
+  <rect x="1" y="1" width="1278" height="358" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-width="2"/>
+  <rect x="64" y="0" width="96" height="4" fill="url(#accentBar)"/>
+
+  <!-- Right architectural K emblem -->
+  <g>
+    <circle cx="1065" cy="180" r="142" fill="none" stroke="#FF7A2F" stroke-opacity=".14" stroke-width="2"/>
+    <circle cx="1065" cy="180" r="98" fill="none" stroke="#FF7A2F" stroke-opacity=".22" stroke-width="1.5"/>
+    <rect x="965" y="80" width="200" height="200" rx="4" fill="#111318" stroke="#2A2F3A" stroke-width="2" transform="rotate(8 1065 180)"/>
+    <rect x="965" y="80" width="200" height="200" rx="4" fill="#101216" stroke="#FF7A2F" stroke-opacity=".35" stroke-width="1.5"/>
+    <text x="1065" y="200" text-anchor="middle" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="82" font-weight="700" fill="#EDEAE4">03</text>
+    <rect x="1032" y="220" width="66" height="3" fill="url(#accentBar)"/>
+    <text x="1065" y="248" text-anchor="middle" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="13" letter-spacing="4" fill="#A6A199">KARKAS</text>
+  </g>
+
+  <!-- Left copy -->
+  <text x="64" y="74" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="15" font-weight="600" letter-spacing="2.2" fill="#FF7A2F">KARKAS / BOT · TELEGRAM SHOP</text>
+  <text x="64" y="154" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.6" fill="#EDEAE4">Telegram Shop Bot</text>
+  <text x="64" y="202" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#A6A199">Каталог, корзина, оформление заказа, SQLite и уведомления администратору</text>
+  <line x1="64" y1="240" x2="880" y2="240" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="1"/>
+  <rect x="64" y="268" width="80.0" height="34" rx="4" fill="#14171D" stroke="#282D37" stroke-width="1.2"/><text x="104.0" y="290" text-anchor="middle" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="13.5" fill="#EDEAE4">Python</text><rect x="154" y="268" width="107.0" height="34" rx="4" fill="#14171D" stroke="#282D37" stroke-width="1.2"/><text x="207.5" y="290" text-anchor="middle" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="13.5" fill="#EDEAE4">aiogram 3</text><rect x="271" y="268" width="80.0" height="34" rx="4" fill="#14171D" stroke="#282D37" stroke-width="1.2"/><text x="311.0" y="290" text-anchor="middle" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="13.5" fill="#EDEAE4">SQLite</text><rect x="361" y="268" width="80.0" height="34" rx="4" fill="#14171D" stroke="#282D37" stroke-width="1.2"/><text x="401.0" y="290" text-anchor="middle" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="13.5" fill="#EDEAE4">Docker</text>
+</svg>
